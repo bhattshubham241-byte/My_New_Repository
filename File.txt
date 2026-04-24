@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 "change from main" 
+=======
+"change by dev" 
+>>>>>>> dev
